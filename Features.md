@@ -1,5 +1,3 @@
-# Features
-
 - [Server](#server)
 - [Client](#client)
 - [Curl and httpie](#curl-and-httpie)
