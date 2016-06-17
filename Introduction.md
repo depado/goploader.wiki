@@ -1,6 +1,3 @@
-# Introduction
-
-
 - [Presentation](#presentation)
 - [Motivation](#motivation)
 - [How it works](#how-it-works)
