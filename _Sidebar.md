@@ -1,7 +1,7 @@
 - [[Introduction|introduction]]
 - [[Features|features]]
 - [[Client|client]]
-  - [[Install|client-install]]
+  - [[Install|install-client]]
   - [[Documentation|client-documentation]]
   - [[Examples|client-examples]]
   - [[File Manager Integration|client-fm]]
