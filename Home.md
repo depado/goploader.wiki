@@ -12,22 +12,18 @@ first run of the client.
 
 ## Table of Contents
 
+- [[Home|Home]]
 - [[Server Guide|server-guide]]
-- [[Client Guide|client-guide]]
-- [[Curl/Httpie|culr-httpie]]
-- [[Features|features]]
-- [[Client|client]]
-  - [[Install|client-install]]
-  - [[Documentation|client-documentation]]
-  - [[Examples|client-examples]]
-  - [[File Manager Integration|client-fm]]
-- [[Curl and httpie|curl-httpie]]
-- [[Server|server]]
+  - [[Build From Source|server-build]]
   - [[Downloads|server-downloads]]
-  - [[Setup|server-setup]]
+  - [[Setup|server-install]]
   - [[Running|server-running]]
-  - [[Proxy Configuration|server-proxy]]
-
+  - [[Serve|server-serve]]
+- [[Client Guide|client-guide]]
+  - [[Build From Source|client-build]]
+  - [[Downloads and Install|client-install]]
+  - [[Documentation|client-documentation]]
+- [[Curl/Httpie|culr-httpie]]
  
 ## Features
 
