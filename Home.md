@@ -23,7 +23,7 @@ first run of the client.
   - [[Build From Source|client-build]]
   - [[Downloads and Install|client-install]]
   - [[Documentation|client-documentation]]
-- [[Curl/Httpie|culr-httpie]]
+- [[Curl/HTTPie|Curl-HTTPie]]
  
 ## Features
 
